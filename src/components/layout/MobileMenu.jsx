@@ -10,7 +10,7 @@ export default function MobileMenu({ open, onClose }) {
   const href = useHref(location.pathname)
   
   // Get the pathname without basename for comparison
-  const normalizedPathname = location.pathname.replace('/liferootsciences', '') || '/'
+  const normalizedPathname = location.pathname.replace('/index', '') || '/'
 
   useEffect(() => {
     if (open) {

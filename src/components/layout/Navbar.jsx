@@ -14,7 +14,7 @@ export default function Navbar() {
   const scrolled = scrollY > 20
   
   // Normalize pathname by removing basename for comparison
-  const normalizedPathname = location.pathname.replace('/liferootsciences', '') || '/'
+  const normalizedPathname = location.pathname.replace('/index', '') || '/'
 
   return (
     <header
